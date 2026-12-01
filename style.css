@@ -117,3 +117,33 @@ body:not(.lang-en) .zh { display: block; } body:not(.lang-en) .en { display: non
     .card { box-shadow: none; border: 1px solid #ccc; }
     .content-panel { display: block !important; }
 }
+/* The aquarium covers the viewport; these are physics boundaries, not clipping edges. */
+body { min-height: 100svh; --title-veil: rgba(249,249,249,.16); --title-halo: rgba(249,249,249,.20); }
+body.dark { --title-veil: rgba(26,26,26,.16); --title-halo: rgba(26,26,26,.20); }
+.header-area { position: relative; z-index: 2; pointer-events: none; }
+.header-area > h1, .header-area > p { position: relative; isolation: isolate; width: fit-content; max-width: 100%; margin-left: auto; margin-right: auto; }
+.header-area > .intro-text { max-width: 500px; }
+.header-area > h1::before, .header-area > p::before {
+    content: ""; position: absolute; inset: -1px -4px; z-index: -1;
+    border-radius: 5px; background: var(--title-veil);
+    box-shadow: 0 1px 5px 1px var(--title-halo);
+    transition: background .3s, box-shadow .3s;
+}
+.nav-right .btn { min-width: 44px; min-height: 40px; font-size: .875rem; }
+.btn:focus-visible, .navbar a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 600px) {
+    .nav-left { gap: 10px; }
+    .nav-right .btn { min-height: 44px; }
+    .main-container { padding-top: 108px; }
+    .header-area > h1 { font-size: 1.45rem; }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+    .nav-container { flex-direction: row; padding: 4px 16px; }
+    .nav-left { gap: 12px; }
+    .main-container { padding-top: 56px; }
+    .header-area { padding-top: 6px !important; margin-bottom: 12px; }
+    .header-area h1 { margin-top: .35em; font-size: 1.35rem; }
+    .header-area p { margin-top: .3em; margin-bottom: .3em; }
+    .header-area .intro-text { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { #geometry-rain { display: none; } }

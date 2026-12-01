@@ -1,0 +1,6 @@
+# Local Finder metadata
+.DS_Store
+**/.DS_Store
+# Recoverable local history and preview launcher are not uploaded
+/_archive/
+/启动本地预览.command

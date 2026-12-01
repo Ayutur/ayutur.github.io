@@ -1,0 +1,332 @@
+{
+  "version": "0.8",
+  "date": "2026-12-01",
+  "engineChecks": [
+    {
+      "name": "原版分离、范围圈与矩形回归范围参数保留",
+      "result": "PASS"
+    },
+    {
+      "name": "所有常态鱼连续左移，边界不反弹也不传送",
+      "result": "PASS"
+    },
+    {
+      "name": "超出原矩形范围才加强回归；群内不强制同速",
+      "result": "PASS"
+    },
+    {
+      "name": "鱼群离开左侧被删除，新群从右侧产生且使用新身份",
+      "result": "PASS"
+    },
+    {
+      "name": "3＋2 合群不移动或复制个体，不触发补鱼",
+      "result": "PASS"
+    },
+    {
+      "name": "四只即使随机等待结束也不触发旋转",
+      "result": "PASS"
+    },
+    {
+      "name": "没有大鱼也能随机旋转；另一随机样本可全程不转",
+      "result": "PASS"
+    },
+    {
+      "name": "旋转圆心固定，个体半径与角速度不同",
+      "result": "PASS"
+    },
+    {
+      "name": "五、六、八只不同半径的鱼都能形成旋转防御",
+      "result": "PASS"
+    },
+    {
+      "name": "旋转结束后回归常态倾角并继续向左离场",
+      "result": "PASS"
+    },
+    {
+      "name": "大鱼追逐可短暂扩大倾角，水平仍向左，随后恢复30度",
+      "result": "PASS"
+    },
+    {
+      "name": "嘴部接触旋转成员时防御阻止捕食，解除后可正常命中",
+      "result": "PASS"
+    },
+    {
+      "name": "中鱼独立活动时保持普通前进，不自发旋转",
+      "result": "PASS"
+    },
+    {
+      "name": "固定种子可重现完整生态",
+      "result": "PASS"
+    },
+    {
+      "name": "多随机样本长期验证：方向、出生死亡守恒、身份、目标和人数预算",
+      "result": "PASS"
+    },
+    {
+      "name": "横竖屏尺寸变化保留身份和普通左游限制",
+      "result": "PASS"
+    },
+    {
+      "name": "水波由后方助推、前方阻滞，对大鱼不施加作用",
+      "result": "PASS"
+    },
+    {
+      "name": "水波能实际改变前进距离而不让普通鱼掉头",
+      "result": "PASS"
+    },
+    {
+      "name": "水波半径有限、随扩散减弱并在到期后释放",
+      "result": "PASS"
+    },
+    {
+      "name": "三次前方水波可触发五只及以上小鱼防御",
+      "result": "PASS"
+    },
+    {
+      "name": "四只受到连续水波仍不产生防御",
+      "result": "PASS"
+    },
+    {
+      "name": "吸收小鱼和中鱼不瞬移、不复制，最多接纳三群",
+      "result": "PASS"
+    },
+    {
+      "name": "达到三次吸收后15—25秒开始散开，保留每条鱼并分回各群",
+      "result": "PASS"
+    },
+    {
+      "name": "旋转速度受限，个体半径增长是渐变且圆心不移动",
+      "result": "PASS"
+    },
+    {
+      "name": "未加入的鱼群不能从外围穿入受保护内侧",
+      "result": "PASS"
+    },
+    {
+      "name": "动态分层演示能吸收新群、倒计时、散开并最终全部离场",
+      "result": "PASS"
+    },
+    {
+      "name": "英文状态、事件与详细标注没有混入中文",
+      "result": "PASS"
+    },
+    {
+      "name": "密集点击保持波数、鱼数和力的上限",
+      "result": "PASS"
+    },
+    {
+      "name": "层数随实际鱼群数从一层增加到四层，每层人数与半径有差异",
+      "result": "PASS"
+    },
+    {
+      "name": "一层允许暂时游出偏好范围，远离时有柔性回归力",
+      "result": "PASS"
+    },
+    {
+      "name": "旋转提速但限幅，单层存在速度变化且能高于旧版慢速",
+      "result": "PASS"
+    },
+    {
+      "name": "旋转群融合突破普通补充上限，计时为实际鱼群数乘6秒",
+      "result": "PASS"
+    },
+    {
+      "name": "靠近的旋转群经过短暂接近后自动融合并按群数倒计时",
+      "result": "PASS"
+    },
+    {
+      "name": "嘴部三角形的原始路径和变换保持不变",
+      "result": "PASS"
+    },
+    {
+      "name": "鱼鳍与尾部接触可以命中，即使鱼中心在嘴部外",
+      "result": "PASS"
+    },
+    {
+      "name": "线段穿过嘴部而所有原顶点都在嘴外时也能命中",
+      "result": "PASS"
+    },
+    {
+      "name": "嘴部完全处于鱼身封闭区域内也能命中",
+      "result": "PASS"
+    },
+    {
+      "name": "靠近但未接触鱼身时不因旧圆形近似误判",
+      "result": "PASS"
+    },
+    {
+      "name": "绘制与碰撞共用相同全身坐标，包括摆尾与旋转",
+      "result": "PASS"
+    },
+    {
+      "name": "旋转半径按原始基准放大1.3倍，所有层均可柔性外出",
+      "result": "PASS"
+    },
+    {
+      "name": "开始旋转立即防御，不再要求先到达指定层或稳定计时",
+      "result": "PASS"
+    },
+    {
+      "name": "大鱼按位置点不能进入旋转圈，并保持向左运动",
+      "result": "PASS"
+    },
+    {
+      "name": "计时结束后检查较大后方区域，有大鱼继续，无大鱼才散开",
+      "result": "PASS"
+    },
+    {
+      "name": "零散鱼的初始数量为鱼群数2—2.5倍，分类近似1:1:2",
+      "result": "PASS"
+    },
+    {
+      "name": "独行小鱼始终独立，速度随机并不超过普通上限的1.2倍",
+      "result": "PASS"
+    },
+    {
+      "name": "寻家小鱼按圆区加入、不追踪，超出普通矩形后重新独立",
+      "result": "PASS"
+    },
+    {
+      "name": "单独小鱼在矩形里但圆区外不会加入",
+      "result": "PASS"
+    },
+    {
+      "name": "寻家小鱼入旋转群不增加层数，并立即受保护",
+      "result": "PASS"
+    },
+    {
+      "name": "贪玩小鱼陪转但不入群，可以向右运动且获得防御",
+      "result": "PASS"
+    },
+    {
+      "name": "贪玩小鱼对等距离左侧旋转目标有更高选择概率",
+      "result": "PASS"
+    },
+    {
+      "name": "零散小鱼可以被捕食，陪转的小鱼则不能被捕食",
+      "result": "PASS"
+    },
+    {
+      "name": "中鱼群散开后寻家成员不会变成一个新鱼群",
+      "result": "PASS"
+    },
+    {
+      "name": "含零散小鱼的长期运行保持身份、出生死亡守恒与总量预算",
+      "result": "PASS"
+    },
+    {
+      "name": "普通鱼在上下软边界附近逐渐回弹，不进行位置夹取",
+      "result": "PASS"
+    },
+    {
+      "name": "旋转在标题区域和下方越界时不受普通边界推回",
+      "result": "PASS"
+    },
+    {
+      "name": "散开后边界回归力逐渐恢复，不突然排斥标题区中的鱼",
+      "result": "PASS"
+    },
+    {
+      "name": "普通鱼群和大鱼的范围圈重叠后逐渐分开，而不是位置跳变",
+      "result": "PASS"
+    },
+    {
+      "name": "没有重叠的范围圈不施加互斥力，旋转中心仍保持固定",
+      "result": "PASS"
+    },
+    {
+      "name": "散鱼目标限制为鱼群数2—2.5倍，退场调度不重复驱逐多余成员",
+      "result": "PASS"
+    },
+    {
+      "name": "详细模式的个体状态只显示一个简短词语",
+      "result": "PASS"
+    },
+    {
+      "name": "玩耍小鱼随机选择圈外陪转或最外层，选择分布不是固定轨道",
+      "result": "PASS"
+    },
+    {
+      "name": "最外层玩耍小鱼实际汇入旋转，但保持散鱼身份并受保护",
+      "result": "PASS"
+    },
+    {
+      "name": "多层旋转时玩耍小鱼目标落在最外层，半径选择保持一段时间",
+      "result": "PASS"
+    }
+  ],
+  "homepageMocks": [
+    {
+      "viewport": "desktop",
+      "noExperimentControls": true,
+      "noActivityClip": true,
+      "physicsBoundsFollowHeader": true,
+      "resizePreservesFish": true,
+      "modeCycle": true,
+      "bilingual": true,
+      "method": "Mock DOM/Canvas only; visual composition not verified"
+    },
+    {
+      "viewport": "portrait",
+      "noExperimentControls": true,
+      "noActivityClip": true,
+      "physicsBoundsFollowHeader": true,
+      "resizePreservesFish": true,
+      "modeCycle": true,
+      "bilingual": true,
+      "method": "Mock DOM/Canvas only; visual composition not verified"
+    },
+    {
+      "viewport": "landscape",
+      "noExperimentControls": true,
+      "noActivityClip": true,
+      "physicsBoundsFollowHeader": true,
+      "resizePreservesFish": true,
+      "modeCycle": true,
+      "bilingual": true,
+      "method": "Mock DOM/Canvas only; visual composition not verified"
+    }
+  ],
+  "changes": "Playful solo fish choose outside or outermost-band orbits; source school counts and admissions stay unchanged",
+  "publishAuthorized": true,
+  "deploymentReceipt": "_archive/发布回执-0.8.json (local, ignored)",
+  "visualQA": "Mock interface/geometry checks; no actual browser screenshot or real-device FPS verification",
+  "httpAssets": [
+    {
+      "file": "assets/ecosystem/app.js",
+      "status": 200
+    },
+    {
+      "file": "assets/ecosystem/collision.js",
+      "status": 200
+    },
+    {
+      "file": "assets/ecosystem/engine.js",
+      "status": 200
+    },
+    {
+      "file": "assets/ecosystem/geometry.js",
+      "status": 200
+    },
+    {
+      "file": "assets/ecosystem/i18n.js",
+      "status": 200
+    },
+    {
+      "file": "assets/ecosystem/shapes.js",
+      "status": 200
+    },
+    {
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "file": "posts/2026-07-01-立体几何教学心得.html",
+      "status": 200
+    },
+    {
+      "file": "style.css",
+      "status": 200
+    }
+  ]
+}

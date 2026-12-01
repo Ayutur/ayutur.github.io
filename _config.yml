@@ -1,0 +1,8 @@
+# Optional Jekyll exclusions. Production retains .nojekyll and serves static files.
+exclude:
+  - _archive
+  - _maintenance
+  - package.json
+  - package-lock.json
+  - README.md
+  - 启动本地预览.command
